@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Lounge and Bar</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome për ikona -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+ <div class="site-title">
+  <h1>NOVA</h1>
+  <p>Lounge and Bar</p>
+</div>
+
+
+
+  <!-- Butonat për kategoritë -->
+  <div class="category-buttons">
+    <button onclick="toggleMenu('hot')"><i class="fas fa-mug-hot"></i> Kafe</button>
+    <button onclick="toggleMenu('cold')"><i class="fas fa-glass-whiskey"></i> Pije freskuese</button>
+    <button onclick="toggleMenu('beer')"><i class="fas fa-beer-mug-empty"></i> Birra</button>
+    <button onclick="toggleMenu('cocktails')"><i class="fas fa-cocktail"></i> Cocktails</button>
+    <button onclick="toggleMenu('alcoholic')"><i class="fas fa-whiskey-glass"></i>Pije alkoolike</button>
+<button onclick="toggleMenu('vere')"><i class="fas fas fa-wine-bottle"></i> Pije alkoolike Shishe</button>
+<button onclick="toggleMenu('shots')">
+  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 64 64" fill="white" style="margin-right: 5px;">
+    <!-- Base -->
+    <ellipse cx="32" cy="60" rx="12" ry="4"/>
+    <!-- Stem -->
+    <rect x="30" y="20" width="4" height="40" rx="2"/>
+    <!-- Bowl -->
+    <ellipse cx="32" cy="16" rx="8" ry="4"/>
+    <!-- Hose -->
+    <path d="M40 30 C50 30, 50 50, 30 50" stroke="white" stroke-width="2" fill="none"/>
+    <!-- Mouthpiece -->
+    <circle cx="30" cy="50" r="2" fill="white"/>
+  </svg>
+  Shisha
+</button>
+
+
+  </div>
+
+  <!-- Kategoritë -->
+  <div class="menu-section">
+
+    <div class="column" id="hot" >
+      <h2><i class="fas fa-mug-hot"></i> Kafe</h2>
+      <ul>
+        <li>Amerikane <span>1.00€</span></li>
+        <li>Double espresso <span>1.40€</span></li>
+        <li>Espresso <span>0.70€</span></li>
+        <li>Makiato e madhe <span>1.00€</span></li>
+        <li>Makiato e vogël <span>1.00€</span></li>
+        <li>Makiato Pa plum <span>1.00€</span></li>
+        <li>Ness classic <span>1.00€</span></li>
+        <li>Ness vanile <span>1.00€</span></li>
+        <li>Çaj <span>0.70€</span></li>
+      </ul>
+    </div>
+
+    <div class="column" id="cold">
+      <h2><i class="fas fa-glass-whiskey"></i> Pije freskuese</h2>
+      <ul>
+        <li>Boronice <span>1.30€</span></li>
+        <li>Coca Cola <span>1.30€</span></li>
+        <li>Coca Cola Zero<span>1.30€</span></li>
+        <li>Cola Mix<span>1.50€</span></li>
+        <li>Dredhez<span>1.30€</span></li>
+        <li>Fanta <span>1.30€</span></li>
+        <li>Gjus <span>1.30€</span></li>
+        <li>Golden Eagle <span>1.30€</span></li>
+        <li>Ice Tea <span>1.30€</span></li>
+        <li>Karrot <span>1.30€</span></li>
+        <li>Moll <span>1.30€</span></li>
+        <li>MultiSola <span>1.30€</span></li>
+        <li>Pjeshke <span>1.30€</span></li>
+        <li>Vishnje <span>1.30€</span></li>
+        <li>Red Bull <span>3.00€</span></li>
+        <li>Schweppes Lemon<span>1.30€</span></li>
+        <li>Schweppes Tonic<span>1.30€</span></li>
+        <li>Sprite <span>1.30€</span></li>
+        <li>Ujë natyral <span>0.80€</span></li>
+        <li>Ujë mineral <span>0.80€</span></li>
+      </ul>
+    </div>
+
+    <div class="column" id="beer">
+      <h2><i class="fas fa-beer-mug-empty"></i> Birra</h2>
+      <ul>
+        <li>Birra Corona <span>4.50€</span></li>
+        <li>Birra Heiniken <span>2.50€</span></li>
+        <li>Birra Lasko <span>2.00€</span></li>
+        <li>Birra Peja <span>1.50€</span></li>
+        <li>Birra Shkupi <span>2.00€</span></li>
+        <li>Draft 03 <span>1.50€</span></li>
+        <li>Draft 05 <span>2.50€</span></li>
+        <li>Radler <span>1.50€</span></li>
+        <li>Smirnof Ice <span>2.50€</span></li>
+      </ul>
+    </div>
+
+    <div class="column" id="cocktails">
+      <h2><i class="fas fa-cocktail"></i> Cocktails</h2>
+      <ul>
+        <li>Cosmopolitan me alkohol<span>4.00€</span></li>
+        <li>Cosmopolitan pa alkohol<span>3.00€</span></li>
+        <li>Mojito me alkohol<span>5.00€</span></li>
+        <li>Mojito pa alkohol<span>4.00€</span></li>
+        <li>Sex on the Beach me alkohol<span>5.00€</span></li>
+        <li>Sex on the Beach me alkohol<span>4.00€</span></li>
+        <li>AMF <span>5.00€</span></li>
+
+      </ul>
+    </div>
+
+
+    <div class="column" id="alcoholic">
+      <h2><i class="fas fa-whiskey-glass"></i> Pije alkoolike</h2>
+      <ul>
+        <li>Absolut Vodka <span>3.50€</span></li>
+        <li>B52 <span>3.00€</span></li>
+        <li>Baileys <span>2.50€</span></li>
+        <li>Belvedere <span>4.00€</span></li>
+        <li>Chivas Regal <span>4.00€</span></li>
+        <li>Gin <span>3.00€</span></li>
+        <li>Grey Goose <span>4.50€</span></li>
+        <li>Hennesy <span>6.00€</span></li>
+        <li>Jack Daniels <span>3.00€</span></li>
+        <li>Jaggermeister <span>3.00€</span></li>
+        <li>Malibu <span>3.00€</span></li>
+        <li>Martini <span>2.50€</span></li>
+        <li>Montenegro <span>2.50€</span></li>
+        <li>Pushkini Red <span>3.00€</span></li>
+        <li>Raki Arre <span>2.50€</span></li>
+        <li>Raki Ftoni <span>2.00€</span></li>
+        <li>Raki Shtepie <span>1.50€</span></li>
+        <li>Tequila <span>3.00€</span></li>
+        <li>Hendricks <span>6.00€</span></li>
+      </ul>
+    </div>
+
+    <div class="column" id="vere">
+      <h2><i class="fas fas fa-wine-bottle"></i>Pije alkoolike Shishe</h2>
+      <ul>
+        <li>Aleksandri e Bardhe <span>3.50€</span></li>
+        <li>Aleksandri e Kuqe <span>3.50€</span></li>
+        <li>Belvedere Shishe <span>130.00€</span></li>
+        <li>Chivas Regal Shishe <span>120.00€</span></li>
+        <li>Gin Shishe 1l Tonic <span>90.00€</span></li>
+        <li>Gray Goose <span>120.00€</span></li>
+        <li>Jack Daniels Shishe <span>80.00€</span></li>
+        <li>Jaggermeister 1l <span>80.00€</span></li>
+        <li>Moet Chandon <span>150.00€</span></li>
+        <li>Moet Chandon Rose<span>180.00€</span></li>
+        <li>Moet Shishe <span>150.00€</span></li>
+      </ul>
+    </div>
+
+      <div class="column" id="shots">
+<h2>
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64" fill="white">
+    <!-- Base -->
+    <ellipse cx="32" cy="60" rx="12" ry="4"/>
+    <!-- Stem -->
+    <rect x="30" y="20" width="4" height="40" rx="2"/>
+    <!-- Bowl -->
+    <ellipse cx="32" cy="16" rx="8" ry="4"/>
+    <!-- Hose -->
+    <path d="M40 30 C50 30, 50 50, 30 50" stroke="white" stroke-width="2" fill="none"/>
+    <!-- Mouthpiece -->
+    <circle cx="30" cy="50" r="2" fill="white"/>
+  </svg>
+  Shisha
+</h2>
+     <ul class="shisha-menu">
+  <li class="shisha-item">
+    <span class="shisha-name">Berlin LEBT 2 Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li>
+  <li class="shisha-item">
+    <span class="shisha-name">Blueberry</span>
+    <span class="shisha-price">7.00€</span>
+  </li>
+  <li class="shisha-item">
+    <span class="shisha-name">Boston Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li>
+  <li class="shisha-item">
+    <span class="shisha-name">Cold Blue Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li>
+  <li class="shisha-item">
+    <span class="shisha-name">Double Moll Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li>
+  <li class="shisha-item">
+    <span class="shisha-name">Dredhez Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li> 
+   <li class="shisha-item">
+    <span class="shisha-name">Ice Bonbon Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li> 
+  <li class="shisha-item">
+    <span class="shisha-name">Lecker Lecker Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li> 
+   <li class="shisha-item">
+    <span class="shisha-name">Mango Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li>  
+  <li class="shisha-item">
+    <span class="shisha-name">Pjeshke Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li>  
+  <li class="shisha-item">
+    <span class="shisha-name">Rrush Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li>
+   <li class="shisha-item">
+    <span class="shisha-name">Vishnje Shish</span>
+    <span class="shisha-price">7.00€</span>
+  </li>
+  <li class="shisha-item-extra">
+    <span>🍓 Fruta</span>
+    <span class="extra-price">+5.00€</span>
+  </li>
+</ul>
+
+    </div>
+  </div>
+ 
+
+<script src="sript.js"></script>
+
+</body>
+</html>
